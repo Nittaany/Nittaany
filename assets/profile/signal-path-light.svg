@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title description" focusable="false">
+  <title id="title">Signal Garden pipeline map</title>
+  <desc id="description">Animated diagram: camera to landmarks and normalization to TFLite Bi-LSTM to isolated sign output; rule parser to local Apple MLX to Groq fallback. The 14 to 30 FPS improvement is attributed to zero-copy shared-memory multiprocessing.</desc>
+  <style>
+    @keyframes signal-flow {
+      to { stroke-dashoffset: -44; }
+    }
+    @keyframes signal-pulse {
+      0%, 100% { opacity: .55; transform: scale(.85); }
+      50% { opacity: 1; transform: scale(1.45); }
+    }
+    @keyframes role-one {
+      0%, 27% { opacity: 1; }
+      34%, 100% { opacity: 0; }
+    }
+    @keyframes role-two {
+      0%, 32% { opacity: 0; }
+      39%, 59% { opacity: 1; }
+      66%, 100% { opacity: 0; }
+    }
+    @keyframes role-three {
+      0%, 64% { opacity: 0; }
+      71%, 92% { opacity: 1; }
+      99%, 100% { opacity: 0; }
+    }
+    .signal-flow {
+      stroke-dasharray: 4 18;
+      animation: signal-flow 2.4s linear infinite;
+    }
+    .role-one { opacity: 1; animation: role-one 9s linear infinite; }
+    .role-two { opacity: 0; animation: role-two 9s linear infinite; }
+    .role-three { opacity: 0; animation: role-three 9s linear infinite; }
+    .signal-dot {
+      fill: #e8614d;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: signal-pulse 1.8s ease-in-out infinite;
+    }
+    .signal-dot.delay-1 { animation-delay: .6s; }
+    .signal-dot.delay-2 { animation-delay: 1.2s; }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-flow, .signal-dot, .role-one, .role-two, .role-three { animation: none; }
+    }
+  </style>
+  <rect width="1200" height="480" rx="26" fill="#f5f8f3"/>
+  <path d="M28 103H1172M28 296H1172" stroke="#e0e9e1" stroke-width="1"/>
+
+  <text x="64" y="46" fill="#567566" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" letter-spacing="2.2">SIGNAL GARDEN</text>
+  <text x="64" y="78" fill="#1b2b23" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="23" font-weight="650">Signals in motion</text>
+  <text class="role-one" x="1100" y="78" text-anchor="end" fill="#27754f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="1">AI / ML + COMPUTER VISION</text>
+  <text class="role-two" x="1100" y="78" text-anchor="end" fill="#27754f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="1">LOCAL-FIRST LLM TOOLING</text>
+  <text class="role-three" x="1100" y="78" text-anchor="end" fill="#27754f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="1">FULL-STACK SYSTEMS</text>
+  <circle cx="1120" cy="50" r="4" fill="#27754f"/>
+  <circle cx="1137" cy="50" r="4" fill="#72a88a"/>
+  <circle cx="1154" cy="50" r="4" fill="#bad3c1"/>
+
+  <text x="64" y="129" fill="#486858" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="1.6">01  /  COMPUTER VISION</text>
+
+  <path class="signal-flow" d="M254 173H329M596 173H672M899 173H971" fill="none" stroke="#27754f" stroke-width="2"/>
+  <path d="M325 169 333 173 325 177ZM668 169 676 173 668 177ZM967 169 975 173 967 177Z" fill="#27754f"/>
+  <circle class="signal-dot" cx="290" cy="173" r="3"/>
+  <circle class="signal-dot delay-1" cx="632" cy="173" r="3"/>
+  <circle class="signal-dot delay-2" cx="934" cy="173" r="3"/>
+
+  <g>
+    <rect x="64" y="137" width="190" height="72" rx="15" fill="#ffffff" stroke="#d4e2d7"/>
+    <rect x="83" y="162" width="31" height="22" rx="5" fill="none" stroke="#27754f" stroke-width="1.7"/>
+    <path d="M90 162 94 156H103L107 162M98.5 168.5A4.5 4.5 0 1 0 98.5 177.5A4.5 4.5 0 1 0 98.5 168.5Z" fill="none" stroke="#27754f" stroke-width="1.5"/>
+    <text x="128" y="181" fill="#1b2b23" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="600">Camera</text>
+  </g>
+  <g>
+    <rect x="342" y="137" width="254" height="72" rx="15" fill="#ffffff" stroke="#d4e2d7"/>
+    <path d="M365 160 374 169 366 185M365 160 385 157M374 169 385 181M366 185 385 181M385 157 385 181" fill="none" stroke="#27754f" stroke-width="1.4" stroke-linecap="round"/>
+    <circle cx="365" cy="160" r="2.4" fill="#27754f"/>
+    <circle cx="374" cy="169" r="2.4" fill="#27754f"/>
+    <circle cx="366" cy="185" r="2.4" fill="#27754f"/>
+    <circle cx="385" cy="157" r="2.4" fill="#27754f"/>
+    <circle cx="385" cy="181" r="2.4" fill="#27754f"/>
+    <text x="402" y="166" fill="#1b2b23" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="600">Landmarks /</text>
+    <text x="402" y="187" fill="#1b2b23" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="600">normalization</text>
+  </g>
+  <g>
+    <rect x="684" y="137" width="215" height="72" rx="15" fill="#ffffff" stroke="#d4e2d7"/>
+    <circle cx="710" cy="160" r="4" fill="none" stroke="#27754f" stroke-width="1.5"/>
+    <circle cx="710" cy="174" r="4" fill="none" stroke="#27754f" stroke-width="1.5"/>
+    <circle cx="710" cy="188" r="4" fill="none" stroke="#27754f" stroke-width="1.5"/>
+    <circle cx="726" cy="160" r="4" fill="none" stroke="#27754f" stroke-width="1.5"/>
+    <circle cx="726" cy="174" r="4" fill="none" stroke="#27754f" stroke-width="1.5"/>
+    <circle cx="726" cy="188" r="4" fill="none" stroke="#27754f" stroke-width="1.5"/>
+    <path d="M714 160H722M714 174H722M714 188H722" stroke="#27754f" stroke-width="1.2"/>
+    <text x="744" y="179" fill="#1b2b23" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600">TFLite Bi-LSTM</text>
+  </g>
+  <g>
+    <rect x="981" y="137" width="173" height="72" rx="15" fill="#ffffff" stroke="#d4e2d7"/>
+    <path d="M1002 159H1021M1002 173H1021M1002 187H1021" stroke="#27754f" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="1003" cy="159" r="2.5" fill="#27754f"/>
+    <circle cx="1003" cy="173" r="2.5" fill="#27754f"/>
+    <circle cx="1003" cy="187" r="2.5" fill="#27754f"/>
+    <text x="1032" y="166" fill="#1b2b23" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="600">Isolated sign</text>
+    <text x="1032" y="187" fill="#1b2b23" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="600">output</text>
+  </g>
+
+  <rect x="64" y="230" width="1090" height="42" rx="12" fill="#eaf4ec" stroke="#ccdfd0"/>
+  <text x="84" y="257" fill="#1f714b" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700">14 → 30 FPS</text>
+  <path d="M225 241V261" stroke="#b3cdb9"/>
+  <text x="245" y="256" fill="#405d4c" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="500">via zero-copy shared-memory multiprocessing</text>
+
+  <text x="64" y="324" fill="#486858" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="1.6">02  /  LLM SENTENCE FLOW</text>
+
+  <path class="signal-flow" d="M365 379H457M750 379H842" fill="none" stroke="#27754f" stroke-width="2"/>
+  <path d="M453 375 461 379 453 383ZM838 375 846 379 838 383Z" fill="#27754f"/>
+  <circle class="signal-dot delay-1" cx="410" cy="379" r="3"/>
+  <circle class="signal-dot delay-2" cx="797" cy="379" r="3"/>
+
+  <g>
+    <rect x="100" y="343" width="265" height="72" rx="15" fill="#ffffff" stroke="#d4e2d7"/>
+    <path d="M124 361H145M124 369H140M124 377H145M124 385H137" stroke="#27754f" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="165" y="384" fill="#1b2b23" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="600">Rule parser</text>
+  </g>
+  <g>
+    <rect x="475" y="343" width="275" height="72" rx="15" fill="#ffffff" stroke="#d4e2d7"/>
+    <rect x="499" y="361" width="28" height="28" rx="7" fill="#eaf4ec" stroke="#639678"/>
+    <path d="M495 366H499M495 375H499M495 384H499M527 366H531M527 375H531M527 384H531M506 357V361M520 357V361M506 389V393M520 389V393" stroke="#27754f" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="543" y="384" fill="#1b2b23" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16.5" font-weight="600">Local Apple MLX</text>
+  </g>
+  <g>
+    <rect x="860" y="343" width="240" height="72" rx="15" fill="#ffffff" stroke="#d4e2d7"/>
+    <circle cx="884" cy="379" r="5" fill="none" stroke="#27754f" stroke-width="1.5"/>
+    <circle cx="906" cy="367" r="4" fill="none" stroke="#27754f" stroke-width="1.5"/>
+    <circle cx="906" cy="391" r="4" fill="none" stroke="#27754f" stroke-width="1.5"/>
+    <path d="M889 377 902 369M889 381 902 389M910 367H917V391H910" fill="none" stroke="#27754f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="930" y="384" fill="#1b2b23" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="600">Groq fallback</text>
+  </g>
+</svg>

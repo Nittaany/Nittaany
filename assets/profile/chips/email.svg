@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="125" height="44" viewBox="0 0 125 44" role="img" aria-labelledby="title">
+  <title id="title">Email</title>
+  <style>
+    .chip-bg { fill: #f4f7f2; stroke: #c3d0c7; }
+    .chip-label { fill: #26372d; }
+    @media (prefers-color-scheme: dark) {
+      .chip-bg { fill: #17211b; stroke: #43594a; }
+      .chip-label { fill: #e7f0e9; }
+    }
+  </style>
+  <rect class="chip-bg" x=".5" y=".5" width="124" height="43" rx="21.5"/>
+  <rect x="15" y="14" width="23" height="16" rx="2.5" fill="none" stroke="#91e0ad" stroke-width="1.8"/>
+  <path d="m16 15 10.5 8L37 15" fill="none" stroke="#91e0ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
+  <text class="chip-label" x="47" y="27.5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="650">Email</text>
+</svg>
