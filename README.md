@@ -26,59 +26,72 @@
 <hr>
 
 <p align="center">
-  I'm Satyam, a computer science graduate from Chennai, now in Kathmandu.<br>
-  I build things that can be measured, write the tests, and write down where they still fall short.
+  Computer science graduate from SRM Institute of Science and Technology in Chennai, now back in Kathmandu.<br>
+  My final-year project is a webcam system that moves a mouse with hand gestures and recognises Indian Sign Language, and I presented the paper at AdComSys 2026.<br>
+  I work on full-stack web apps and on applied AI/ML, mostly computer vision.<br>
+  <sub><i>You can't become the best without first being the worst.</i></sub>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/glance-dark.svg"><img src="assets/profile/glance-light.svg" alt="At a glance: junior full-stack developer or AI/ML intern, Kathmandu, B.Tech CSE with distinction, first-author paper" width="840"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/glance-1-dark.svg"><img src="assets/profile/glance-1-light.svg" alt="Focus: Full-stack developer, AI/ML, computer vision" width="196"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/glance-2-dark.svg"><img src="assets/profile/glance-2-light.svg" alt="Based in Kathmandu, Nepal, studied in Chennai" width="176"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/glance-3-dark.svg"><img src="assets/profile/glance-3-light.svg" alt="Education: B.Tech CSE, SRMIST, First Class with Distinction" width="226"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/glance-4-dark.svg"><img src="assets/profile/glance-4-light.svg" alt="Research: first-author paper, AdComSys 2026" width="170"></picture>
 </p>
-
-## Where to start
-
-| If you are hiring for | Start with | Why it is a good first look |
-| :-- | :-- | :-- |
-| Junior full-stack or backend developer | [CashDash](https://github.com/Nittaany/CashDash) ([live demo](https://cash-dash-one.vercel.app)) | A working money app that stays correct under pressure, with automated tests |
-| AI/ML or computer vision intern | [Gesture and sign language interface](https://github.com/Nittaany/dual-mode-gesture-isl) ([video](https://youtu.be/6OAXb4nhgCM)) | Research presented at AdComSys 2026, with honest accuracy numbers |
-| Python or developer tooling | [knowpiler](https://github.com/Nittaany/knowpiler) | A command-line tool built in small, tested steps |
 
 ## Selected work
 
 <p align="center">
-  <a href="https://github.com/Nittaany/dual-mode-gesture-isl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/work-jarvis-dark.svg"><img src="assets/profile/work-jarvis-light.svg" alt="Gesture and sign language interface" width="840"></picture></a>
+  <a href="https://github.com/Nittaany/dual-mode-gesture-isl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-jarvis-info-dark.svg"><img src="assets/profile/card-jarvis-info-light.svg" alt="Gesture and sign language interface (summary)" width="410"></picture></a>
+  <a href="https://github.com/Nittaany/dual-mode-gesture-isl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-jarvis-flow-dark.svg"><img src="assets/profile/card-jarvis-flow-light.svg" alt="Gesture and sign language interface (how it works)" width="370"></picture></a>
   <br>
-  <a href="https://github.com/Nittaany/dual-mode-gesture-isl">Code</a> &nbsp;|&nbsp; <a href="https://youtu.be/6OAXb4nhgCM">Demo video</a>
+  <b>Gesture and sign language interface</b>: computer vision and machine learning, Python. <a href="https://github.com/Nittaany/dual-mode-gesture-isl">Code</a> | <a href="https://youtu.be/6OAXb4nhgCM">Demo video</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nittaany/CashDash"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/work-cashdash-dark.svg"><img src="assets/profile/work-cashdash-light.svg" alt="CashDash" width="840"></picture></a>
+  <a href="https://github.com/Nittaany/CashDash"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-cashdash-info-dark.svg"><img src="assets/profile/card-cashdash-info-light.svg" alt="CashDash (summary)" width="410"></picture></a>
+  <a href="https://github.com/Nittaany/CashDash"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-cashdash-flow-dark.svg"><img src="assets/profile/card-cashdash-flow-light.svg" alt="CashDash (how it works)" width="370"></picture></a>
   <br>
-  <a href="https://github.com/Nittaany/CashDash">Code</a> &nbsp;|&nbsp; <a href="https://cash-dash-one.vercel.app">Live demo</a> (free hosting, so the first load can take up to a minute)
+  <b>CashDash</b>: full-stack web app, React, Node, MongoDB. <a href="https://github.com/Nittaany/CashDash">Code</a> | <a href="https://cash-dash-one.vercel.app">Live demo</a> (free hosting, the first load can take about a minute)
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nittaany/knowpiler"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/work-knowpiler-dark.svg"><img src="assets/profile/work-knowpiler-light.svg" alt="knowpiler" width="840"></picture></a>
+  <a href="https://github.com/Nittaany/knowpiler"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-knowpiler-info-dark.svg"><img src="assets/profile/card-knowpiler-info-light.svg" alt="knowpiler (summary)" width="410"></picture></a>
+  <a href="https://github.com/Nittaany/knowpiler"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-knowpiler-flow-dark.svg"><img src="assets/profile/card-knowpiler-flow-light.svg" alt="knowpiler (how it works)" width="370"></picture></a>
   <br>
-  <a href="https://github.com/Nittaany/knowpiler">Code</a>
+  <b>knowpiler</b>: developer tooling, Python, in development. <a href="https://github.com/Nittaany/knowpiler">Code</a>
 </p>
 
 ## Experience
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/exp-apollo-dark.svg"><img src="assets/profile/exp-apollo-light.svg" alt="Apollo Tyres, Project Intern" width="840"></picture>
-  <br><br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/exp-1stop-dark.svg"><img src="assets/profile/exp-1stop-light.svg" alt="1Stop.ai, Backend Web Development Intern" width="840"></picture>
-</p>
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/icon-tyre-dark.svg"><img align="absmiddle" src="assets/profile/icon-tyre-light.svg" alt="Tyre icon" height="32"></picture> Apollo Tyres: Project Intern, Pre-Development, Global R&D
+
+Mar 2025 to Jul 2025, remote
+
+- Built an automated labelling prototype using digital image processing filters and vision model selection, to detect and segment four core tyre tread features from unlabelled images.
+- Prepared first-stage, feature-labelled image datasets across tyre types for downstream generative AI models.
+- Collaborated with the AutoCAD track in a 4-month R&D project.
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/icon-work-dark.svg"><img align="absmiddle" src="assets/profile/icon-work-light.svg" alt="Laptop icon" height="32"></picture> 1Stop.ai: Backend Web Development Intern
+
+Oct 2024 to Dec 2024, remote
+
+- Built three server-side web apps in PHP and Laravel on MySQL: a to-do list, a task manager and a hotel management system.
+- Implemented user authentication and a modular MVC structure.
+- Worked on REST API improvements.
 
 ## Skills
 
-Solid chips are tools I used in my projects. Dashed ones come from coursework, internships and training.
+- **Languages:** `Python` `JavaScript` `TypeScript` `C/C++` `SQL` `Bash` `PHP`
+- **AI, computer vision and LLMs:** `TensorFlow` `Keras` `TensorFlow Lite` `OpenCV` `MediaPipe` `scikit-learn` `NumPy` `Pandas` `LiteLLM` `Apple MLX`
+- **Backend and data:** `Node.js` `Express` `REST APIs` `JWT` `Zod` `Laravel` `MongoDB Atlas` `MySQL`
+- **Frontend:** `React` `Next.js` `Vite` `Tailwind CSS` `HTML` `CSS`
+- **Cloud and DevOps:** `AWS (EC2, S3, CloudFront, IAM)` `Docker` `Docker Compose` `GitHub Actions` `Jenkins` `Terraform` `Ansible`
+- **Testing and tools:** `pytest` `Vitest` `Supertest` `Postman` `gitleaks` `Git` `GitHub` `Linux`
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/stack-dark.svg"><img src="assets/profile/stack-light.svg" alt="Skills, split into used in projects and coursework or training" width="840"></picture>
-</p>
+## Education and credentials
 
-## Credentials
+**B.Tech in Computer Science and Engineering**, SRM Institute of Science and Technology, Chennai. Jun 2022 to May 2026. CGPA 8.79/10, First Class with Distinction.
 
 <p align="center">
   <a href="https://www.credly.com/badges/7f79acd9-cd98-43e3-9dda-be64dde688da/public_url"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/cred-aws-dark.svg"><img src="assets/profile/cred-aws-light.svg" alt="AWS Academy Machine Learning Foundations" width="160"></picture></a>
@@ -90,27 +103,44 @@ Solid chips are tools I used in my projects. Dashed ones come from coursework, i
 
 ## Leadership
 
+- **Vice Secretary, Futurix (C.Tech Association, SRMIST):** directed 5+ technical events, including the ULTRON 8.0 hackathon with 2,500+ participants, and led social media, growing event reach and engagement by 40%+.
+- **Technical Member, CSI SRM and Aaruush (Team Envision):** supported technical hackathons and mentored juniors in frontend UI/UX.
+
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/lead-dark.svg"><img src="assets/profile/lead-light.svg" alt="Leadership at Futurix and CSI SRM and Aaruush" width="840"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/lead-1-dark.svg"><img src="assets/profile/lead-1-light.svg" alt="2,500+ people at the ULTRON 8.0 hackathon" width="152"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/lead-2-dark.svg"><img src="assets/profile/lead-2-light.svg" alt="5+ technical events directed" width="152"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/lead-3-dark.svg"><img src="assets/profile/lead-3-light.svg" alt="40%+ growth in reach and engagement" width="152"></picture>
 </p>
 
 ## Path
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-dark.svg"><img src="assets/profile/path-light.svg" alt="Timeline from starting B.Tech in 2022 to now" width="900"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-1-dark.svg"><img src="assets/profile/path-1-light.svg" alt="Jun 2022: Starts B.Tech at SRMIST" width="152"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-2-dark.svg"><img src="assets/profile/path-2-light.svg" alt="Oct 2024: Backend intern at 1Stop.ai" width="152"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-3-dark.svg"><img src="assets/profile/path-3-light.svg" alt="Mar 2025: Project intern at Apollo Tyres R&D" width="152"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-4-dark.svg"><img src="assets/profile/path-4-light.svg" alt="May 2026: Graduates with Distinction" width="152"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-5-dark.svg"><img src="assets/profile/path-5-light.svg" alt="Jun 2026: Presents paper at AdComSys 2026" width="152"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-6-dark.svg"><img src="assets/profile/path-6-light.svg" alt="Jul 2026: Starts building knowpiler" width="152"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-7-dark.svg"><img src="assets/profile/path-7-light.svg" alt="Now: Building knowpiler, open to roles" width="152"></picture>
 </p>
 
-## For engineers: how my projects hold up
+## Engineering notes
 
-Optional, about three minutes. Real systems fail in physical, boring ways, so these are the problems I designed around.
+Optional reading. Real systems fail in physical, boring ways, so these are the problems I designed around.
 
 <details>
 <summary><b>Gesture and sign language interface</b>: six design decisions</summary>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/sys-a-dark.svg"><img src="assets/profile/sys-a-light.svg" alt="Separate programs keep the cursor smooth, shoulder-width normalisation, and an Idle class" width="840"></picture>
-  <br><br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/sys-b-dark.svg"><img src="assets/profile/sys-b-light.svg" alt="Ending sentences, falling back from AI to plain words, waking without a voice" width="840"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-j-freeze-dark.svg"><img src="assets/profile/scene-j-freeze-light.svg" alt="A cursor that never freezes" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-j-distance-dark.svg"><img src="assets/profile/scene-j-distance-light.svg" alt="Same sign at any distance" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-j-idle-dark.svg"><img src="assets/profile/scene-j-idle-light.svg" alt="Learning to do nothing" width="256"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-j-sentence-dark.svg"><img src="assets/profile/scene-j-sentence-light.svg" alt="Where does a sentence end" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-j-fallback-dark.svg"><img src="assets/profile/scene-j-fallback-light.svg" alt="When the AI stalls" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-j-wake-dark.svg"><img src="assets/profile/scene-j-wake-light.svg" alt="Starting without a voice" width="256"></picture>
 </p>
 
 </details>
@@ -119,31 +149,104 @@ Optional, about three minutes. Real systems fail in physical, boring ways, so th
 <summary><b>CashDash</b>: three correctness problems</summary>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/notes-dark.svg"><img src="assets/profile/notes-light.svg" alt="Ten simultaneous spends, splitting 100 three ways, two logins in one second" width="840"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-c-wallet-dark.svg"><img src="assets/profile/scene-c-wallet-light.svg" alt="Ten spends, one wallet" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-c-split-dark.svg"><img src="assets/profile/scene-c-split-light.svg" alt="Splitting 100 three ways" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-c-token-dark.svg"><img src="assets/profile/scene-c-token-light.svg" alt="Two logins, one second" width="256"></picture>
 </p>
 
 </details>
 
 <details>
-<summary><b>knowpiler</b>: three trust problems</summary>
+<summary><b>knowpiler</b>: six design decisions</summary>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/sys-k-dark.svg"><img src="assets/profile/sys-k-light.svg" alt="Scanned PDFs flagged not lost, fingerprints reveal changed sources, a test overturns a security claim" width="840"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-k-ladder-dark.svg"><img src="assets/profile/scene-k-ladder-light.svg" alt="Claims need proof" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-k-scans-dark.svg"><img src="assets/profile/scene-k-scans-light.svg" alt="Blank pages do not vanish" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-k-drift-dark.svg"><img src="assets/profile/scene-k-drift-light.svg" alt="Notes that notice changes" width="256"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-k-baseurl-dark.svg"><img src="assets/profile/scene-k-baseurl-light.svg" alt="Right key, wrong server" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-k-claim-dark.svg"><img src="assets/profile/scene-k-claim-light.svg" alt="Three reviewers, one test" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/scene-k-gate-dark.svg"><img src="assets/profile/scene-k-gate-light.svg" alt="Prepare, never auto-submit" width="256"></picture>
 </p>
 
 </details>
 
+## Contact
+
+Open to full-stack developer and AI/ML roles. Email is the quickest way to reach me.
+
 <p align="center">
-  <br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/cta-dark.svg"><img src="assets/profile/cta-light.svg" alt="Hiring a junior developer or an AI intern? I would like to hear about it." width="840"></picture>
-  <br>
   <a href="mailto:nitantsatyam123@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/btn-email-dark.svg"><img src="assets/profile/btn-email-light.svg" alt="Email me" height="44"></picture></a>
-  &nbsp;
   <a href="https://linkedin.com/in/SATYAM-c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/btn-linkedin-dark.svg"><img src="assets/profile/btn-linkedin-light.svg" alt="LinkedIn" height="44"></picture></a>
-  &nbsp;
   <a href="https://www.satyamchaudhary.com.np/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/btn-portfolio-dark.svg"><img src="assets/profile/btn-portfolio-light.svg" alt="Portfolio" height="44"></picture></a>
-  &nbsp;
   <a href="https://github.com/Nittaany"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/btn-github-dark.svg"><img src="assets/profile/btn-github-light.svg" alt="GitHub" height="44"></picture></a>
-  <br><br>
-  <sub>© 2026 Satyam Chaudhary</sub>
 </p>
+
+<details>
+<summary>Profile data for crawlers and ATS (JSON-LD)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Satyam Chaudhary",
+  "jobTitle": "Full-stack developer; AI/ML and computer vision",
+  "email": "mailto:nitantsatyam123@gmail.com",
+  "url": "https://www.satyamchaudhary.com.np/",
+  "sameAs": [
+    "https://github.com/Nittaany",
+    "https://linkedin.com/in/SATYAM-c"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Kathmandu",
+    "addressCountry": "NP"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "SRM Institute of Science and Technology, Chennai"
+  },
+  "knowsAbout": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "MySQL",
+    "Computer vision",
+    "Machine learning",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "AWS Academy Machine Learning Foundations"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Oracle Certified Foundations Associate"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Cisco Ethical Hacker"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Cisco Networking Basics"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "NPTEL Communication Networks"
+    }
+  ]
+}
+```
+
+</details>
+
+<p align="center"><sub>© 2026 Satyam Chaudhary</sub></p>

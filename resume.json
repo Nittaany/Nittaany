@@ -1,0 +1,174 @@
+{
+  "basics": {
+    "name": "Satyam Chaudhary",
+    "label": "Full-stack developer; AI/ML and computer vision",
+    "email": "nitantsatyam123@gmail.com",
+    "url": "https://www.satyamchaudhary.com.np/",
+    "location": {
+      "city": "Kathmandu",
+      "countryCode": "NP"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "Nittaany",
+        "url": "https://github.com/Nittaany"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "SATYAM-c",
+        "url": "https://linkedin.com/in/SATYAM-c"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Apollo Tyres",
+      "position": "Project Intern, Pre-Development, Global R&D",
+      "startDate": "2025-03",
+      "endDate": "2025-07",
+      "summary": "Built an automated labelling prototype using digital image processing filters and vision model selection to detect and segment four core tyre tread features from unlabelled images. Prepared first-stage, feature-labelled image datasets across tyre types for downstream generative AI models. Collaborated with the AutoCAD track in a 4-month R&D project."
+    },
+    {
+      "name": "1Stop.ai",
+      "position": "Backend Web Development Intern",
+      "startDate": "2024-10",
+      "endDate": "2024-12",
+      "summary": "Built three server-side web apps in PHP and Laravel on MySQL (to-do list, task manager, hotel management system) with authentication and a modular MVC structure; worked on REST API improvements."
+    }
+  ],
+  "education": [
+    {
+      "institution": "SRM Institute of Science and Technology, Chennai",
+      "studyType": "B.Tech",
+      "area": "Computer Science and Engineering",
+      "startDate": "2022-06",
+      "endDate": "2026-05",
+      "score": "8.79/10 CGPA, First Class with Distinction"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Gesture and sign language interface",
+      "url": "https://github.com/Nittaany/dual-mode-gesture-isl",
+      "description": "CPU-only webcam system: touchless virtual mouse plus isolated Indian Sign Language recognition. 5-fold cross-validation accuracy 72.7% +/- 4.1% on 10 signs plus Idle (532 clips); 52 automated tests; throughput 14 to 30 FPS. First author, AdComSys 2026."
+    },
+    {
+      "name": "CashDash",
+      "url": "https://github.com/Nittaany/CashDash",
+      "description": "Full-stack money tracker and group expense splitter (React, Node, Express, MongoDB Atlas, Docker, GitHub Actions). Live demo: https://cash-dash-one.vercel.app"
+    },
+    {
+      "name": "knowpiler",
+      "url": "https://github.com/Nittaany/knowpiler",
+      "description": "Python developer tooling that checks CV claims against real code and drafts applications a human approves. In development; collection layer built, 80 automated tests."
+    }
+  ],
+  "publications": [
+    {
+      "name": "Webcam-Based Dual-Mode Hand Gesture Interface for Computer Control and Indian Sign Language",
+      "publisher": "AdComSys 2026 (proceedings to appear)",
+      "releaseDate": "2026-06"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "keywords": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "C/C++",
+        "SQL",
+        "Bash",
+        "PHP"
+      ]
+    },
+    {
+      "name": "AI, computer vision and LLMs",
+      "keywords": [
+        "TensorFlow",
+        "Keras",
+        "TensorFlow Lite",
+        "OpenCV",
+        "MediaPipe",
+        "scikit-learn",
+        "NumPy",
+        "Pandas",
+        "LiteLLM",
+        "Apple MLX"
+      ]
+    },
+    {
+      "name": "Backend and data",
+      "keywords": [
+        "Node.js",
+        "Express",
+        "REST APIs",
+        "JWT",
+        "Zod",
+        "Laravel",
+        "MongoDB Atlas",
+        "MySQL"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "keywords": [
+        "React",
+        "Next.js",
+        "Vite",
+        "Tailwind CSS",
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "name": "Cloud and DevOps",
+      "keywords": [
+        "AWS",
+        "Docker",
+        "Docker Compose",
+        "GitHub Actions",
+        "Jenkins",
+        "Terraform",
+        "Ansible"
+      ]
+    },
+    {
+      "name": "Testing and tools",
+      "keywords": [
+        "pytest",
+        "Vitest",
+        "Supertest",
+        "Postman",
+        "gitleaks",
+        "Git",
+        "GitHub",
+        "Linux"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "AWS Academy Machine Learning Foundations",
+      "url": "https://www.credly.com/badges/7f79acd9-cd98-43e3-9dda-be64dde688da/public_url"
+    },
+    {
+      "name": "Oracle Certified Foundations Associate",
+      "url": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=DC20044A811377F383050F00CFD2B25E83908AC5DD1EF0C1F9FB4406C4824495"
+    },
+    {
+      "name": "Cisco Ethical Hacker",
+      "url": "https://www.credly.com/badges/53ab07f5-eeff-4c01-95b2-80448aca61c1/public_url"
+    },
+    {
+      "name": "Cisco Networking Basics",
+      "url": "https://www.credly.com/badges/e1db1d55-0387-4127-b04e-896718586e8f/public_url"
+    },
+    {
+      "name": "NPTEL Communication Networks",
+      "url": "https://archive.nptel.ac.in/content/noc/NOC25/SEM1/Ecertificates/117/noc25-ee12/Course/NPTEL25EE12S24330345804507064.pdf"
+    }
+  ]
+}

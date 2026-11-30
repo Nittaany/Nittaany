@@ -1,0 +1,16 @@
+# Satyam Chaudhary
+
+> Full-stack developer and AI/ML (computer vision) graduate based in Kathmandu, Nepal. B.Tech CSE, SRM Institute of Science and Technology, First Class with Distinction (CGPA 8.79). First author of a paper presented at AdComSys 2026.
+
+## Projects
+- [Gesture and sign language interface](https://github.com/Nittaany/dual-mode-gesture-isl): CPU-only webcam mouse control and Indian Sign Language recognition (Python, MediaPipe, TensorFlow Lite).
+- [CashDash](https://github.com/Nittaany/CashDash): full-stack money tracker and group expense splitter (React, Node, Express, MongoDB). Live demo: https://cash-dash-one.vercel.app
+- [knowpiler](https://github.com/Nittaany/knowpiler): Python developer tooling that checks CV claims against real code (in development).
+
+## Contact
+- Email: nitantsatyam123@gmail.com
+- LinkedIn: https://linkedin.com/in/SATYAM-c
+- Portfolio: https://www.satyamchaudhary.com.np/
+
+## Machine-readable
+- [resume.json](resume.json): JSON Resume format
