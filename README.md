@@ -33,10 +33,10 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/glance-1-dark.svg"><img src="assets/profile/glance-1-light.svg" alt="Focus: Full-stack developer, AI/ML, computer vision" width="196"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/glance-2-dark.svg"><img src="assets/profile/glance-2-light.svg" alt="Based in Kathmandu, Nepal, studied in Chennai" width="176"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/glance-3-dark.svg"><img src="assets/profile/glance-3-light.svg" alt="Education: B.Tech CSE, SRMIST, First Class with Distinction" width="226"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/glance-4-dark.svg"><img src="assets/profile/glance-4-light.svg" alt="Research: first-author paper, AdComSys 2026" width="170"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/glance-1-dark.svg"><img src="assets/profile/glance-1-light.svg" alt="Focus: Full-stack developer, AI/ML, computer vision" width="300"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/glance-2-dark.svg"><img src="assets/profile/glance-2-light.svg" alt="Based in Kathmandu, Nepal, studied in Chennai" width="300"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/glance-3-dark.svg"><img src="assets/profile/glance-3-light.svg" alt="Education: B.Tech CSE, SRMIST, First Class with Distinction" width="300"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/glance-4-dark.svg"><img src="assets/profile/glance-4-light.svg" alt="Research: first-author paper, AdComSys 2026" width="300"></picture>
 </p>
 
 ## Selected work
@@ -64,30 +64,26 @@
 
 ## Experience
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/icon-tyre-dark.svg"><img align="absmiddle" src="assets/profile/icon-tyre-light.svg" alt="Tyre icon" height="32"></picture> Apollo Tyres: Project Intern, Pre-Development, Global R&D
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/exp1-left-dark.svg"><img src="assets/profile/exp1-left-light.svg" alt="Apollo Tyres, Project Intern, Pre-Development, Global R&D, Mar to Jul 2025, remote" width="250"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/exp1-right-dark.svg"><img src="assets/profile/exp1-right-light.svg" alt="Apollo Tyres work: Built an automated labelling prototype using digital image processing filters and vision model selection, to detect and segment four core tyre tread features from unlabelled images. Prepared first-stage, feature-labelled image datasets across tyre types for downstream generative AI models. Collaborated with the AutoCAD track in a 4-month R&D project." width="440"></picture>
+</p>
 
-Mar 2025 to Jul 2025, remote
-
-- Built an automated labelling prototype using digital image processing filters and vision model selection, to detect and segment four core tyre tread features from unlabelled images.
-- Prepared first-stage, feature-labelled image datasets across tyre types for downstream generative AI models.
-- Collaborated with the AutoCAD track in a 4-month R&D project.
-
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/icon-work-dark.svg"><img align="absmiddle" src="assets/profile/icon-work-light.svg" alt="Laptop icon" height="32"></picture> 1Stop.ai: Backend Web Development Intern
-
-Oct 2024 to Dec 2024, remote
-
-- Built three server-side web apps in PHP and Laravel on MySQL: a to-do list, a task manager and a hotel management system.
-- Implemented user authentication and a modular MVC structure.
-- Worked on REST API improvements.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/exp2-left-dark.svg"><img src="assets/profile/exp2-left-light.svg" alt="1Stop.ai, Backend Web Development Intern, Oct to Dec 2024, remote" width="250"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/exp2-right-dark.svg"><img src="assets/profile/exp2-right-light.svg" alt="1Stop.ai work: Built three server-side web apps in PHP and Laravel on MySQL: a to-do list, a task manager and a hotel management system. Implemented user authentication and a modular MVC structure. Worked on REST API improvements." width="440"></picture>
+</p>
 
 ## Skills
 
-- **Languages:** `Python` `JavaScript` `TypeScript` `C/C++` `SQL` `Bash` `PHP`
-- **AI, computer vision and LLMs:** `TensorFlow` `Keras` `TensorFlow Lite` `OpenCV` `MediaPipe` `scikit-learn` `NumPy` `Pandas` `LiteLLM` `Apple MLX`
-- **Backend and data:** `Node.js` `Express` `REST APIs` `JWT` `Zod` `Laravel` `MongoDB Atlas` `MySQL`
-- **Frontend:** `React` `Next.js` `Vite` `Tailwind CSS` `HTML` `CSS`
-- **Cloud and DevOps:** `AWS (EC2, S3, CloudFront, IAM)` `Docker` `Docker Compose` `GitHub Actions` `Jenkins` `Terraform` `Ansible`
-- **Testing and tools:** `pytest` `Vitest` `Supertest` `Postman` `gitleaks` `Git` `GitHub` `Linux`
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/skill-1-dark.svg"><img src="assets/profile/skill-1-light.svg" alt="Languages: Python, JavaScript, TypeScript, C/C++, SQL, Bash, PHP" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/skill-2-dark.svg"><img src="assets/profile/skill-2-light.svg" alt="AI, vision and LLMs: TensorFlow, Keras, TensorFlow Lite, OpenCV, MediaPipe, scikit-learn, NumPy, Pandas, LiteLLM, Apple MLX" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/skill-3-dark.svg"><img src="assets/profile/skill-3-light.svg" alt="Backend and data: Node.js, Express, REST APIs, JWT, Zod, Laravel, MongoDB Atlas, MySQL" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/skill-4-dark.svg"><img src="assets/profile/skill-4-light.svg" alt="Frontend: React, Next.js, Vite, Tailwind CSS, HTML, CSS" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/skill-5-dark.svg"><img src="assets/profile/skill-5-light.svg" alt="Cloud and DevOps: AWS EC2, S3, CloudFront, IAM, Docker, Docker Compose, GitHub Actions, Jenkins, Terraform, Ansible" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/skill-6-dark.svg"><img src="assets/profile/skill-6-light.svg" alt="Testing and tools: pytest, Vitest, Supertest, Postman, gitleaks, Git, GitHub, Linux" width="256"></picture>
+</p>
 
 ## Education and credentials
 
@@ -114,15 +110,7 @@ Oct 2024 to Dec 2024, remote
 
 ## Path
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-1-dark.svg"><img src="assets/profile/path-1-light.svg" alt="Jun 2022: Starts B.Tech at SRMIST" width="152"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-2-dark.svg"><img src="assets/profile/path-2-light.svg" alt="Oct 2024: Backend intern at 1Stop.ai" width="152"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-3-dark.svg"><img src="assets/profile/path-3-light.svg" alt="Mar 2025: Project intern at Apollo Tyres R&D" width="152"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-4-dark.svg"><img src="assets/profile/path-4-light.svg" alt="May 2026: Graduates with Distinction" width="152"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-5-dark.svg"><img src="assets/profile/path-5-light.svg" alt="Jun 2026: Presents paper at AdComSys 2026" width="152"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-6-dark.svg"><img src="assets/profile/path-6-light.svg" alt="Jul 2026: Starts building knowpiler" width="152"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path-7-dark.svg"><img src="assets/profile/path-7-light.svg" alt="Now: Building knowpiler, open to roles" width="152"></picture>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path2-1-dark.svg"><img src="assets/profile/path2-1-light.svg" alt="Jun 2022: Starts B.Tech at SRMIST" width="114"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path2-2-dark.svg"><img src="assets/profile/path2-2-light.svg" alt="Oct 2024: Backend intern at 1Stop.ai" width="114"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path2-3-dark.svg"><img src="assets/profile/path2-3-light.svg" alt="Mar 2025: Project intern Apollo Tyres" width="114"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path2-4-dark.svg"><img src="assets/profile/path2-4-light.svg" alt="May 2026: Graduates with Distinction" width="114"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path2-5-dark.svg"><img src="assets/profile/path2-5-light.svg" alt="Jun 2026: Presents paper AdComSys 2026" width="114"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path2-6-dark.svg"><img src="assets/profile/path2-6-light.svg" alt="Jul 2026: Starts building knowpiler" width="114"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/path2-7-dark.svg"><img src="assets/profile/path2-7-light.svg" alt="Now: Still building knowpiler" width="114"></picture></p>
 
 ## Engineering notes
 
@@ -183,6 +171,32 @@ Open to full-stack developer and AI/ML roles. Email is the quickest way to reach
   <a href="https://www.satyamchaudhary.com.np/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/btn-portfolio-dark.svg"><img src="assets/profile/btn-portfolio-light.svg" alt="Portfolio" height="44"></picture></a>
   <a href="https://github.com/Nittaany"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/btn-github-dark.svg"><img src="assets/profile/btn-github-light.svg" alt="GitHub" height="44"></picture></a>
 </p>
+
+<details>
+<summary>Plain-text version for ATS and screen readers</summary>
+
+**Apollo Tyres, Project Intern, Pre-Development, Global R&D** (Mar to Jul 2025, remote)
+
+- Built an automated labelling prototype using digital image processing filters and vision model selection, to detect and segment four core tyre tread features from unlabelled images.
+- Prepared first-stage, feature-labelled image datasets across tyre types for downstream generative AI models.
+- Collaborated with the AutoCAD track in a 4-month R&D project.
+
+**1Stop.ai, Backend Web Development Intern** (Oct to Dec 2024, remote)
+
+- Built three server-side web apps in PHP and Laravel on MySQL: a to-do list, a task manager and a hotel management system.
+- Implemented user authentication and a modular MVC structure.
+- Worked on REST API improvements.
+
+**Skills**
+
+- **Languages:** `Python` `JavaScript` `TypeScript` `C/C++` `SQL` `Bash` `PHP`
+- **AI, vision and LLMs:** `TensorFlow` `Keras` `TensorFlow Lite` `OpenCV` `MediaPipe` `scikit-learn` `NumPy` `Pandas` `LiteLLM` `Apple MLX`
+- **Backend and data:** `Node.js` `Express` `REST APIs` `JWT` `Zod` `Laravel` `MongoDB Atlas` `MySQL`
+- **Frontend:** `React` `Next.js` `Vite` `Tailwind CSS` `HTML` `CSS`
+- **Cloud and DevOps:** `AWS EC2` `S3` `CloudFront` `IAM` `Docker` `Docker Compose` `GitHub Actions` `Jenkins` `Terraform` `Ansible`
+- **Testing and tools:** `pytest` `Vitest` `Supertest` `Postman` `gitleaks` `Git` `GitHub` `Linux`
+
+</details>
 
 <details>
 <summary>Profile data for crawlers and ATS (JSON-LD)</summary>
