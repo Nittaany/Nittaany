@@ -26,8 +26,7 @@
 <hr>
 
 <p align="center">
-  Computer science graduate from SRM Institute of Science and Technology in Chennai, now back in Kathmandu.<br>
-  My final-year project is a webcam system that moves a mouse with hand gestures and recognises Indian Sign Language, and I presented the paper at AdComSys 2026.<br>
+  Computer Science graduate from SRM-KTR where my final-year project was a webcam-based dual interface system that moves a mouse with hand gestures and recognises Indian Sign Language. Later, I presented the paper at AdComSys 2026.<br>
   I work on full-stack web apps and on applied AI/ML, mostly computer vision.<br>
   <sub><i>You can't become the best without first being the worst.</i></sub>
 </p>
@@ -209,10 +208,7 @@ Open to full-stack developer and AI/ML roles. Email is the quickest way to reach
   "jobTitle": "Full-stack developer; AI/ML and computer vision",
   "email": "mailto:nitantsatyam123@gmail.com",
   "url": "https://www.satyamchaudhary.com.np/",
-  "sameAs": [
-    "https://github.com/Nittaany",
-    "https://linkedin.com/in/SATYAM-c"
-  ],
+  "sameAs": ["https://github.com/Nittaany", "https://linkedin.com/in/SATYAM-c"],
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Kathmandu",
